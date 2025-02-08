@@ -4,17 +4,23 @@ To obtain a YouTube Data API key, follow these steps:
 Go to Google Cloud Console: Visit the [Google Cloud Console](https://console.cloud.google.com/).
 
 Create a New Project: Click on the "Select a project" dropdown, then click "New Project". Enter a project name and click "Create".
+![](https://github.com/starsky3000/openStarPlayer/blob/main/images/project.jpg?raw=true)
+
 
 ### 2. Enable the YouTube Data API
 Navigate to the API Library: In the Google Cloud Console, click on "APIs & Services" > "Library" in the left-hand menu.
+![](https://github.com/starsky3000/openStarPlayer/blob/main/images/library.jpg?raw=true)
 
 Search for YouTube Data API: In the search bar, type "YouTube Data API v3", select it, and click "Enable".
+![](https://github.com/starsky3000/openStarPlayer/blob/main/images/search.jpg?raw=true)
+![](https://github.com/starsky3000/openStarPlayer/blob/main/images/enable.jpg?raw=true)
 
 ### 3. Create an API Key
 Go to the Credentials Page: Click on "APIs & Services" > "Credentials" in the left-hand menu.
+![](https://github.com/starsky3000/openStarPlayer/blob/main/images/credentials.jpg?raw=true)
 
 Create an API Key: Click on "Create Credentials" and select "API Key". Once generated, copy and save the API key.
-
+![](https://github.com/starsky3000/openStarPlayer/blob/main/images/key.jpg?raw=true)
 
 
 ***
